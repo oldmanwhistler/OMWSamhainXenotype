@@ -73,6 +73,7 @@
     <li MayRequire="sarg.alphagenes">AG_NoLowerAntennae</li>
     <li MayRequire="sarg.alphagenes">AG_NoLeather</li>
     <li MayRequire="sarg.alphagenes">AG_NoMeat</li>
+    <li MayRequire="deimos.corpsechildrenupdate">CorpseChildren_CorpseChildGene</li>
   </genes>
   </XenotypeDef>
 </Defs>
