@@ -47,11 +47,11 @@ I was aiming for that horror movie supernatural killer vibe.
 
 ![Samhain](https://raw.githubusercontent.com/oldmanwhistler/OMWSamhainXenotype/refs/heads/main/Docs/images/samhain.png)
 
+![Masked](https://raw.githubusercontent.com/oldmanwhistler/OMWSamhainXenotype/refs/heads/main/Docs/images/costumed.png)
+
 ![Sweet Tooth](https://raw.githubusercontent.com/oldmanwhistler/OMWSamhainXenotype/refs/heads/main/Docs/images/sweet_tooth.png)
 
-![Costumed](https://raw.githubusercontent.com/oldmanwhistler/OMWSamhainXenotype/refs/heads/main/Docs/images/costumed.png)
-
-The Anonymity and Dessert needs are added by an optional mod add-on because they require Ideology, VE Memes and Structures, and VE Cooking.
+The Masked and Candy needs are implemented by the optional [Samhain Xenotype - Hidden Hungers](https://steamcommunity.com/sharedfiles/filedetails/?id=3830647035) mod to keep this one light-weight and low-conflict with other mods.
 
 ### Scenario
 

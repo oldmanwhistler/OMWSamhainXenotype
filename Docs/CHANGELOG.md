@@ -5,7 +5,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.0.1] - 2026-12-10
 
+- Change "Costumed" to "Masked" (label change, def stays the same to not break saves)
 - Make brawler/psychopath icons grayscale because "Trait and Backstory Icons" can use it for the trait.
+- Masked gene will suppress Nudist
 - If using [Corpse Children](https://steamcommunity.com/sharedfiles/filedetails/?id=3525305141) then they will get the Corpse Child trait.
 
 ## [1.0.0] - 2026-10-29
