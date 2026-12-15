@@ -107,4 +107,22 @@
         <selectionWeight>0</selectionWeight>
         <canGenerateInGeneSet>false</canGenerateInGeneSet>
     </GeneDef>
+
+    <GeneDef MayRequire="PandasticFanta.Vanilla.SeasonalTraits">
+        <defName>OMW_Samhain_ST_Autumnborn</defName>
+        <label>autumnborn</label>
+        <labelShortAdj>autumnborn</labelShortAdj>
+        <description>Carriers of this gene have a strong affinity for the autumn season, feeling most comfortable and confident during the cooler months. They may experience a slight increase in mood and energy levels when the leaves change color and temperatures drop.</description>
+        <iconPath>UI/Genes/OMW_Autumnborn</iconPath>
+        <displayCategory>OMW_Samhain</displayCategory>
+        <biostatCpx>1</biostatCpx>
+        <biostatMet>0</biostatMet>
+        <selectionWeight>0</selectionWeight>
+        <canGenerateInGeneSet>false</canGenerateInGeneSet>
+        <forcedTraits>
+            <li>
+                <def>ST_Autumnborn</def>
+            </li>
+        </forcedTraits>
+    </GeneDef>
 </Defs>

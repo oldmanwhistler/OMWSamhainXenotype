@@ -74,6 +74,7 @@
     <li MayRequire="sarg.alphagenes">AG_NoLeather</li>
     <li MayRequire="sarg.alphagenes">AG_NoMeat</li>
     <li MayRequire="deimos.corpsechildrenupdate">CorpseChildren_CorpseChildGene</li>
+    <li MayRequire="PandasticFanta.Vanilla.SeasonalTraits">OMW_Samhain_ST_Autumnborn</li>
   </genes>
   </XenotypeDef>
 </Defs>
