@@ -51,7 +51,11 @@ I was aiming for that horror movie supernatural killer vibe.
 
 ![Sweet Tooth](https://raw.githubusercontent.com/oldmanwhistler/OMWSamhainXenotype/refs/heads/main/Docs/images/sweet_tooth.png)
 
+![Autumnborn](https://raw.githubusercontent.com/oldmanwhistler/OMWSamhainXenotype/refs/heads/main/Docs/images/autumnborn.png)
+
 The Masked and Candy needs are implemented by the optional [Samhain Xenotype - Hidden Hungers](https://steamcommunity.com/sharedfiles/filedetails/?id=3830647035) mod to keep this one light-weight and low-conflict with other mods.
+
+The Autumnborn trait is implemented by [Seasonal Traits](https://steamcommunity.com/sharedfiles/filedetails/?id=3855796901)
 
 ### Scenario
 
@@ -69,7 +73,8 @@ The Masked and Candy needs are implemented by the optional [Samhain Xenotype - H
 These aren't required but they unlock additional content.
 
 - [Sam's Trick or Treat Costume](https://steamcommunity.com/sharedfiles/filedetails/?id=3827335380) - adds costumes to the starting scenario.
-- [Samhain Xenotype - Hidden Hungers](https://steamcommunity.com/sharedfiles/filedetails/?id=3830647035) - Add-on to active the Anonymity and Dessert needs from the Costumed and Sweet Tooth genes. Requires Ideology.
+- [Samhain Xenotype - Hidden Hungers](https://steamcommunity.com/sharedfiles/filedetails/?id=3830647035) - Add-on to active the Masked and Candy craving needs.
+- [Seasonal Traits](https://steamcommunity.com/sharedfiles/filedetails/?id=3855796901)
 
 ## Recommended Mods
 
@@ -101,4 +106,4 @@ This is an unofficial, non-commercial fan work, not affiliated with, endorsed by
 
 ![Splash](https://raw.githubusercontent.com/oldmanwhistler/OMWSamhainXenotype/refs/heads/main/Docs/images/splash.png)
 
-keywords: halloween, trick or treat, darkness, night, candy, horror, serial killer
+keywords: halloween, trick or treat, darkness, night, candy, horror, serial killer, fall, seasons
