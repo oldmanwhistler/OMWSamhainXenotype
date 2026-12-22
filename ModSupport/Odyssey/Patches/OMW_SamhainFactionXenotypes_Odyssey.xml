@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+<!-- they wouldn't be part of the traders guild -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/FactionDef[defName="Salvagers"]/xenotypeSet/xenotypeChances</xpath>
+    <value><OMW_Samhain>0.008</OMW_Samhain></value>
+  </Operation>
+</Patch>

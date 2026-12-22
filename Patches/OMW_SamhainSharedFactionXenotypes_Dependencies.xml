@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/FactionDef[defName="Pirate"]/xenotypeSet/xenotypeChances</xpath>
+    <value><OMW_Samhain>0.004</OMW_Samhain></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/FactionDef[defName="AG_XenohumanPirates"]/xenotypeSet/xenotypeChances</xpath>
+    <value><OMW_Samhain>0.012</OMW_Samhain></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/FactionDef[defName="AG_OutlanderCivilUnion"]/xenotypeSet/xenotypeChances</xpath>
+    <value><OMW_Samhain>0.0003</OMW_Samhain></value>
+  </Operation>
+</Patch>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/FactionDef[defName="BS_Hell"]/xenotypeSet/xenotypeChances</xpath>
+    <value><OMW_Samhain>0.002</OMW_Samhain></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/FactionDef[defName="BS_Outcasts"]/xenotypeSet/xenotypeChances</xpath>
+    <value><OMW_Samhain>0.02</OMW_Samhain></value>
+  </Operation>  
+</Patch>
