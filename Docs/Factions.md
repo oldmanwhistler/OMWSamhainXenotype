@@ -1,6 +1,6 @@
 # Factions
 
-The following factions are patched to have a low change of spawning Samhain.
+The following factions are patched to have a low chance of spawning Samhain.
 
 - Biotech
   - Waster Pirates

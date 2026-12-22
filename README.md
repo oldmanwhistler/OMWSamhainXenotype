@@ -13,7 +13,7 @@
 - Xenotype: Samhain.
 - Scenario: Three Samhain nomads looking for a place to settle.
 - Mod is XML-only and relies on VEF, Big and Small, and Alpha Genes for functionality.  
-- No faction but will appear with low chances in other factions.
+- No faction but will [appear with low chances in other factions](https://github.com/oldmanwhistler/OMWSamhainXenotype/blob/main/Docs/Factions.md).
 
 ## Inspiration
 
