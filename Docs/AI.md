@@ -2,6 +2,8 @@
 
 This is a free mod with an AI disclosure so you can easily avoid it if that is your prerogative.
 
+This is an XML only xenotype mod so it was mostly done by hand.
+
 ## How AI was used
 
 - [Atlas](https://github.com/lordfelixmotosr/atlas)
